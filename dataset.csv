@@ -1,0 +1,181 @@
+utterance,intent
+What is my account balance?,check_balance
+How much money do I have?,check_balance
+Show me my current balance,check_balance
+Tell me my wallet balance,check_balance
+Check my funds please,check_balance
+What is the balance in my account?,check_balance
+How much is left in my wallet?,check_balance
+Display my account summary,check_balance
+Can you show me my available balance?,check_balance
+I want to see my account balance,check_balance
+What is my remaining balance?,check_balance
+How much do I have in my account?,check_balance
+Balance check please,check_balance
+Show wallet amount,check_balance
+My account funds please,check_balance
+What are my available funds?,check_balance
+Check my account please,check_balance
+Tell me how much is in my wallet,check_balance
+What is my current account status?,check_balance
+How much money is available in my account?,check_balance
+Where is my order?,track_order
+Track my package,track_order
+What is the status of my delivery?,track_order
+Has my order shipped?,track_order
+Give me order tracking info,track_order
+When will my order arrive?,track_order
+My package is not here yet,track_order
+Tell me the delivery status,track_order
+Is my order on the way?,track_order
+Check my shipment status,track_order
+Order status update please,track_order
+Where is the item I ordered?,track_order
+Can you track my parcel?,track_order
+Has my parcel been dispatched?,track_order
+I need to know where my order is,track_order
+What is the estimated delivery date?,track_order
+Track order ORD-9821,track_order
+Show me my latest order status,track_order
+My delivery is late where is it?,track_order
+Order tracking information please,track_order
+Show my transaction history,transaction_history
+What did I spend last month?,transaction_history
+List my recent purchases,transaction_history
+Show payment history,transaction_history
+Give me spending report,transaction_history
+What are my recent transactions?,transaction_history
+Show all my payments,transaction_history
+Transaction list please,transaction_history
+My purchase history,transaction_history
+Show me what I have spent,transaction_history
+I want to see my spending summary,transaction_history
+What transactions happened this week?,transaction_history
+Display my payment records,transaction_history
+How much did I spend this month?,transaction_history
+Show my billing history,transaction_history
+List all my orders and payments,transaction_history
+Recent payment details,transaction_history
+My account transaction log,transaction_history
+What purchases did I make recently?,transaction_history
+Show my full payment history,transaction_history
+Apply a discount coupon,apply_coupon
+I have a promo code SAVE20,apply_coupon
+Use my voucher code FLAT100,apply_coupon
+Redeem coupon code,apply_coupon
+Enter discount code please,apply_coupon
+I have a coupon to apply,apply_coupon
+Apply promo code EMI0,apply_coupon
+Use my gift voucher,apply_coupon
+I want to redeem a coupon,apply_coupon
+My coupon code is SAVE20,apply_coupon
+Can you apply this promo code for me?,apply_coupon
+Use discount code FLAT100,apply_coupon
+I have a special offer code,apply_coupon
+Apply my reward points code,apply_coupon
+Coupon application please,apply_coupon
+I have a referral code to use,apply_coupon
+Please apply coupon SAVE20 to my order,apply_coupon
+Can you use my voucher FLAT100?,apply_coupon
+Use promo during checkout,apply_coupon
+Apply my discount code now,apply_coupon
+I want a refund,request_refund
+Return this product,request_refund
+Cancel my order and refund money,request_refund
+My product is defective I need a refund,request_refund
+Process my return request,request_refund
+I am not happy with this product refund please,request_refund
+The item I received is damaged,request_refund
+Wrong product delivered please refund,request_refund
+I want to return my purchase,request_refund
+Give my money back,request_refund
+Product not as described want refund,request_refund
+Cancel and refund my recent order,request_refund
+I need to return this item,request_refund
+Please process a refund for me,request_refund
+Refund my payment,request_refund
+The item is broken I want my money back,request_refund
+I received a wrong item,request_refund
+Product quality is bad I want a return,request_refund
+Help me with a refund request,request_refund
+Initiate return for my order,request_refund
+What are the EMI options?,emi_enquiry
+Can I pay in installments?,emi_enquiry
+Tell me about no cost EMI,emi_enquiry
+How many months EMI available?,emi_enquiry
+Split payment options please,emi_enquiry
+What is the monthly installment for 6000?,emi_enquiry
+EMI calculator for 12000,emi_enquiry
+Can I buy now and pay later?,emi_enquiry
+Is zero cost EMI available?,emi_enquiry
+How do I pay in 3 months?,emi_enquiry
+Monthly payment plan for 9000,emi_enquiry
+EMI for 6 months on this product,emi_enquiry
+What are the installment plans?,emi_enquiry
+I want to pay in parts,emi_enquiry
+No cost EMI details please,emi_enquiry
+How much per month for 12 month EMI?,emi_enquiry
+EMI options for a 15000 purchase,emi_enquiry
+Break my payment into installments,emi_enquiry
+Is equated monthly installment available?,emi_enquiry
+Tell me about flexible payment options,emi_enquiry
+I want to buy a laptop,purchase_product
+Add phone to my cart,purchase_product
+Purchase headphones for me,purchase_product
+Order a new keyboard,purchase_product
+Buy running shoes online,purchase_product
+I want to order a smartwatch,purchase_product
+Help me buy a gaming mouse,purchase_product
+Purchase a wireless earbuds,purchase_product
+I need to order a tablet,purchase_product
+Buy me a television,purchase_product
+I want to get a new mobile phone,purchase_product
+Order a standing desk for me,purchase_product
+Purchase a coffee maker,purchase_product
+I want to buy a camera,purchase_product
+Help me purchase a printer,purchase_product
+I need a new laptop bag,purchase_product
+Buy a fitness tracker for me,purchase_product
+Order noise cancelling headphones,purchase_product
+I want to purchase a router,purchase_product
+Get me a portable charger,purchase_product
+Hello,greeting
+Hi there,greeting
+Good morning,greeting
+Hey FinBot,greeting
+Hi how are you,greeting
+Good afternoon,greeting
+Hey there,greeting
+Hello I need help,greeting
+Greetings,greeting
+Hi good evening,greeting
+Hello FinBot,greeting
+What is up,greeting
+Hey,greeting
+Good day,greeting
+Hi I am here,greeting
+Hello can you help me,greeting
+Sup,greeting
+Hi buddy,greeting
+Good morning FinBot,greeting
+Hey I need assistance,greeting
+Bye,farewell
+Goodbye,farewell
+See you later,farewell
+Thanks bye,farewell
+Take care,farewell
+Goodbye FinBot,farewell
+That is all thank you,farewell
+I am done for now bye,farewell
+See you soon,farewell
+Thank you and goodbye,farewell
+Catch you later,farewell
+Alright bye,farewell
+I will come back later,farewell
+Thanks for the help bye,farewell
+Have a good day,farewell
+Goodbye thank you,farewell
+That will be all,farewell
+Signing off,farewell
+OK bye,farewell
+See ya,farewell
